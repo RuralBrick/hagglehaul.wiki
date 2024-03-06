@@ -31,5 +31,7 @@ When a confirmed Trip's start time has passed, it will be displayed below the "A
 
 ### Additional Note
 
-A Trip's card will always contain a small preview image of a map, with the Trip's route shown as a line. Clicking on this image opens a Route Preview popup, where the Trip's route can be viewed it detail.
+A Trip's card will always contain a small preview image of a map, with the Trip's route shown as a line. Clicking on this image opens a Route Preview popup, where the Trip's route can be viewed it detail. 
+
+When selecting a Driver's bid or canceling a Trip, a confirmation popup will always be shown, asking you to confirm your decision by clicking the orange "Yes" button before the action is completed.
 
