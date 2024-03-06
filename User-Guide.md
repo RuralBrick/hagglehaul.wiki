@@ -42,7 +42,7 @@ Once a Trip has been confirmed, it will be displayed below the "Confirmed Trips"
 
 ![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/4b37c4ff-8661-4e5f-88f4-043931f3ee20)
 
-This card will now display Driver's information and the selected bid's amount instead of the Trip's pickup and destination addresses, and an "Options" dropdown menu has replaced the orange "Cancel Trip" button. The "Options" dropdown allows you to select "Cancel Trip" which will cancel the Trip as before, and "Show More" which will open a pop-up containing the Trip's pickup and destination addresses was well as the selected Driver's information. This includes their email, phone number, and type of vehicle. 
+This card will now display Driver's information and the selected bid's amount instead of the Trip's pickup and destination addresses, and an "Options" dropdown menu has replaced the orange "Cancel Trip" button. The "Options" dropdown allows you to select "Cancel Trip" which will cancel the Trip as before, and "Show More" which will open a pop-up containing the Trip's pickup and destination addresses was well as the selected Driver's information. This includes their email, phone number, and vehicle specifications. 
 
 ![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/9ea53c1b-e066-4044-9078-d25991ae898e)
 
