@@ -58,7 +58,7 @@ When a confirmed Trip's start time has passed, it will be displayed below the "A
 
 ### Additional Notes
 
-A Trip's card will always contain a small preview image of a map, with the Trip's route shown as a line. Clicking on this image opens a Route Preview popup, where the Trip's route can be viewed it detail. 
+A Trip's card will always contain a small preview image of a map, with the Trip's route shown as a line. Clicking on this image opens a Route Preview popup, where the Trip's route can be viewed in detail. 
 
 ![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/9c18aef6-4533-496e-99a4-8e7ae9ba3734)
 
