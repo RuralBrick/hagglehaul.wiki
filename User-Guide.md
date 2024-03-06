@@ -29,7 +29,7 @@ Once a Trip has been confirmed, it will be displayed below the "Confirmed Trips"
 
 When a confirmed Trip's start time has passed, it will be displayed below the "Archived Trips" header. Its displayed information is the same as a confirmed Trip, but it does not have a "Cancel Trip" button or "Options" dropdown, as both are now unnecessary.
 
-### Additional Note
+### Additional Notes
 
 A Trip's card will always contain a small preview image of a map, with the Trip's route shown as a line. Clicking on this image opens a Route Preview popup, where the Trip's route can be viewed it detail. 
 
