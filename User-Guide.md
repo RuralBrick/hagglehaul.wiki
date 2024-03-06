@@ -66,3 +66,8 @@ When selecting a Driver's bid or canceling a Trip, a confirmation popup will alw
 
 ![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/604d8991-c590-4c00-be08-5611d675840a)
 ![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/285e1c12-15eb-4975-8abe-6a7511111bdb)
+
+## Profile Page
+
+### Settings Page
+
