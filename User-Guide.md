@@ -2,8 +2,12 @@
 
 Begin by opening the [Hagglehaul website](https://hagglehaul.azurewebsites.net/). You will be taken to a login page.
 
+![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/e5f3365e-7c7c-4038-bfa6-20e469c269bf)
+
 If you already have an account, please enter your credentials, press the "Submit" button, and proceed to the section of this guide appropriate to your account role. 
 If you do not, please click on the "Register" button. You will be taken to a registration page.
+
+![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/462c232e-5416-4907-ba3e-6862b344caca)
 
 On this page, you may enter a valid email address and a valid password (longer than 2 characters, but shorter than 90). You must also use the radio buttons beneath the password textbox to select your account's role, either a Rider or a Driver. In general, Riders post Trips for Drivers to place bids on, and select a Driver's bid. This determines which Driver will be carrying the Rider on a given Trip. Please keep this in mind when deciding in what role to use Hagglehaul.
 
