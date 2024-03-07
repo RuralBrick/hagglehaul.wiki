@@ -76,7 +76,7 @@ At the top of any page, you will see a navigation bar, which contains links to b
 
 Clicking on the "Profile" link will bring you to the Profile page, which contains links to several other user profile related pages
 
-![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/e482e509-ec13-42b3-9c32-c2d46a8868af)
+![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/6dde61df-f20a-476b-b5b0-38bf990f8fb5)
 
 Of these links, only "Settings" is necessary or developed. Clicking on "Settings" will bring you to the Settings page.
 
