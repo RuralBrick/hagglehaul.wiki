@@ -20,6 +20,7 @@ When you are finished, click the "Submit" button. You will be taken to the "My T
 ### Adding a New Trip
 
 On the My Trips page, there is a blue "+Add Trip" button to the right of the "Confirmed Trips" header. 
+
 ![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/a348a13a-4926-45a2-9afa-6a4f0e9e1d9c)
 
 Clicking this button will open a pop-up menu, asking for the Trip's details. 
