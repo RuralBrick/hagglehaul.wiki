@@ -70,5 +70,28 @@ When selecting a Driver's bid or canceling a Trip, a confirmation popup will alw
 
 ## Profile Page
 
+At the top of any page, you will see a navigation bar, which contains links to both the My Trips page and the Profile page. It also has a button, that, when clicked, allows you to sign out.
+
+![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/36469053-a374-4dcd-a091-79c73ad030d8)
+
+Clicking on the "Profile" link will bring you to the Profile page, which contains links to several other user profile related pages
+
+![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/e482e509-ec13-42b3-9c32-c2d46a8868af)
+
+Of these links, only "Settings" is necessary or developed. Clicking on "Settings" will bring you to the Settings page.
+
 ### Settings Page
 
+The Rider's Settings page contains 4 textboxes. 
+
+![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/b03251cb-bbdd-4b41-8524-4ee54392437d)
+
+The textbox labelled "Name" is where you may type your name such that Drivers can identify you, and will be associated with your Trips. The textbox labelled "Phone Number" is where you may type your name such that Drivers can contact you, and will be given to a Driver when you select their bid on one of your Trips. The textbox labelled "New Password" is where you may type a new password should you decide to change your current password, but to do so your new password will have to be valid (longer than 2 characters, but shorter than 90). You will also have to enter your current password in the textbox labelled "Confirm Old Password" to submit any changes. When you have entered the information you wish to change, clicking the orange "Submit Changes" button will attempt to save what you have written. If there is an issue, it will notify you, and no changes to your profile will be made. For example, if you entered an invalid new password, this message would be displayed:
+
+![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/2ff3844c-36f2-4a4e-8d90-73c513a6bc41)
+
+## Signing Out
+
+From the nav bar at the top of any page, you may click the "Sign Out" link at any time. This will sign you out and return you to the login page.
+
+![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/71c00fa7-248f-4f1d-b387-6fc35e4980d6)
