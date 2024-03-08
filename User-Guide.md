@@ -49,11 +49,19 @@ This card will now display Driver's information and the selected bid's amount in
 
 ![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/44632104-b4d9-4a70-8c4c-a6a8cc3ec186)
 
-When the Trip's start time has passed, the Trip will move to "Archived Trips".
+After a Trip's start time has passed, it will remain below "Confirmed Trips" for 24 hours. While it is there, "Rate Driver:" and a set of 5 stars will appear below the Trip's card. 
+
+![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/39a2fb1b-5278-4928-b66b-913fb271c0ec)
+
+Clicking on one of these starts will open a "Rate Trip" popup, where depending on the number of stars including and to the left of the one you clicked, you will be asked to confirm the numerical rating you want to give to the Driver.
+
+![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/b4fc982e-cfec-4142-a266-68a0d27f4cfc)
+
+Once more than 24 hours after the start time passes, the Trip will be moved below "Archived Trips".
 
 ### Archived Trips
 
-When a confirmed Trip's start time has passed, it will be displayed below the "Archived Trips" header. Its displayed information is the same as a confirmed Trip, but it does not have a "Cancel Trip" button or "Options" dropdown, as both are now unnecessary.
+When more than 24 hours after a confirmed Trip's start time passes, it will be displayed below the "Archived Trips" header. Its displayed information is the same as a confirmed Trip, but it does not have a "Cancel Trip" button or "Options" dropdown, as both are now unnecessary.
 
 ![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/8f9ba584-d8cd-4bb1-acf8-afd1a0ed498b)
 
@@ -162,9 +170,19 @@ Clicking on the long blue "Launch Trip" button will open a "Driver Actions" popu
 
 Clicking any of the gray "My Location to Pickup" buttons will open a navigation service that provides a route from your current location to the pickup address. The navigation service opened is indicated by the header above each button. Clicking any of the blue "Pickup to Destination" buttons does the same, except the route shown is instead from the pickup address to the destination address. Clicking the orange "Call Rider", "Text Rider", or "Email Rider" will open the necessary services to perform the action the button describes, using the Rider's given phone number and email address to do so. 
 
+After a Trip's start time has passed, it will remain below "Confirmed Trips" for 24 hours. While it is there, the "Launch Trip" button will be replaced with "Rate Rider:" and a set of 5 stars. 
+
+![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/20303e60-fd25-4b33-8e42-f209298d4b34)
+
+Clicking on one of these starts will open a "Rate Trip" popup, where depending on the number of stars including and to the left of the one you clicked, you will be asked to confirm the numerical rating you want to give to the Rider.
+
+![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/2e0277e3-e84a-4701-875c-03efd50ff3e6)
+
+Once more than 24 hours after the start time passes, the Trip will be moved below "Archived Trips".
+
 ### Archived Trips
 
-When a confirmed Trip's start time has passed, it will be displayed below the "Archived Trips" header. Its displayed information is the same as a confirmed Trip, but it does not have a "Show More" or "Launch Trip" button, as both are now unnecessary.
+When a confirmed more than 24 hours after a confirmed Trip's start time passes, it will be displayed below the "Archived Trips" header. Its displayed information is the same as a confirmed Trip, but it does not have a "Show More" or "Launch Trip" button, as both are now unnecessary.
 
 ![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/64894068-80c8-4bf9-b156-d0c67ccf976c)
 
