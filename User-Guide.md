@@ -98,12 +98,6 @@ The textbox labelled "Name" is where you may type your name such that Drivers ca
 
 ![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/2ff3844c-36f2-4a4e-8d90-73c513a6bc41)
 
-## Signing Out
-
-From the nav bar at the top of any page, you may click the "Sign Out" link at any time. This will sign you out and return you to the login page.
-
-![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/71c00fa7-248f-4f1d-b387-6fc35e4980d6)
-
 # Driver
 
 ## My Trips Page
@@ -208,7 +202,7 @@ The textbox labelled "Name" is where you may type your name such that Riders can
 
 ![image](https://github.com/RuralBrick/hagglehaul/assets/156570378/2ff3844c-36f2-4a4e-8d90-73c513a6bc41)
 
-## Signing Out
+# Signing Out
 
 From the nav bar at the top of any page, you may click the "Sign Out" link at any time. This will sign you out and return you to the login page.
 
