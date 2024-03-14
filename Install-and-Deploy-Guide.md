@@ -23,4 +23,4 @@ This should complete deployment.
 
 ## Azure App Service
 
-To deploy the application on Azure App Service manually, a developer should build and obtain a packaged version of the application. To do this, the developer should run `dotnet build --configuration Release` instead of the regular build command. Then, the package can be created by running `dotnet publish -c Release --property:PublishDir='<some directory'`.
+To deploy the application on Azure App Service manually, a developer should build and obtain a packaged version of the application. To do this, the developer should run `dotnet build --configuration Release` instead of the regular build command. Then, the package can be created by running `dotnet publish -c Release --property:PublishDir='<some directory'`. The artifacts can then be uploaded to the Azure App Service.
